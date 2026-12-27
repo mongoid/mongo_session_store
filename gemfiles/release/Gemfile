@@ -1,0 +1,8 @@
+# frozen_string_literal: true
+
+# The Release workflow's bundle, see RELEASING.md.
+# ruby-gem-release requires Ruby 3.3 or newer.
+eval_gemfile "../rails-current-mongoid.gemfile"
+
+gem "commonmarker", "~> 2.10", :require => false
+gem "ruby-gem-release", "0.12.0", :require => false

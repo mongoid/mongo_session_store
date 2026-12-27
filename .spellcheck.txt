@@ -11,6 +11,7 @@ CLI
 DataMapper
 dblock
 de
+Dependabot
 ENV
 Gemfile
 Gemfiles
@@ -45,6 +46,7 @@ README
 rspec
 RuboCop
 RubyGems
+SHAs
 shingara
 streetlogics
 stringify
